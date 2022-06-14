@@ -1,0 +1,1 @@
+The future Bare-Bones Minecraft Server wiki. Stay tuned!
